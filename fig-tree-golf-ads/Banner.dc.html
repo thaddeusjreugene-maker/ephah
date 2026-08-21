@@ -10,22 +10,24 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&display=swap">
   <style>
     body { margin:0; font-family:'Archivo','Helvetica Neue',Helvetica,Arial,sans-serif; }
-    a { color:#C0603C; text-decoration:none; }
-    a:hover { color:#8E4324; }
+    a { color:#1F6B63; text-decoration:none; }
+    a:hover { color:#134A44; }
   </style>
 </helmet>
 
-<div style="position:relative; width:1200px; height:628px; overflow:hidden; box-sizing:border-box; padding:58px 64px; display:flex; flex-direction:column; background:#F5EFE3; color:#1E3A2B;">
+<div style="position:relative; width:1200px; height:628px; overflow:hidden; box-sizing:border-box; padding:58px 64px; display:flex; flex-direction:column; background:#F5EFE3; color:#17392C;">
 
-  <svg viewBox="0 0 100 100" aria-hidden="true" style="position:absolute; right:-120px; top:-140px; width:640px; height:640px; fill:rgba(30,58,43,.07);">
+  <svg viewBox="0 0 100 100" aria-hidden="true" style="position:absolute; right:-120px; top:-140px; width:640px; height:640px; fill:rgba(23,57,44,.07);">
     <path d="M50,84 C44,84 38,88 32,86 C26,84 24,76 28,72 C22,74 12,72 10,64 C8,56 16,50 22,50 C16,44 14,32 20,26 C26,20 36,24 40,30 C38,22 42,10 50,8 C58,10 62,22 60,30 C64,24 74,20 80,26 C86,32 84,44 78,50 C84,50 92,56 90,64 C88,72 78,74 72,72 C76,76 74,84 68,86 C62,88 56,84 50,84 Z"></path>
   </svg>
 
   <div style="position:relative; display:flex; align-items:center; gap:16px;">
-    <svg viewBox="0 0 100 100" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto; fill:#1E3A2B;">
+    <svg viewBox="0 0 100 100" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto; fill:#17392C;">
       <path d="M50,84 C44,84 38,88 32,86 C26,84 24,76 28,72 C22,74 12,72 10,64 C8,56 16,50 22,50 C16,44 14,32 20,26 C26,20 36,24 40,30 C38,22 42,10 50,8 C58,10 62,22 60,30 C64,24 74,20 80,26 C86,32 84,44 78,50 C84,50 92,56 90,64 C88,72 78,74 72,72 C76,76 74,84 68,86 C62,88 56,84 50,84 Z"></path>
     </svg>
     <div style="font-size:16px; font-weight:600; letter-spacing:.32em; text-transform:uppercase;">Fig Tree Golf</div>
+    <div style="flex-grow:1; height:1px; background:rgba(23,57,44,.2);"></div>
+    <div style="font-size:13px; font-weight:600; letter-spacing:.24em; text-transform:uppercase; color:{{accent}};">Christ Driven Golf</div>
   </div>
 
   <div style="flex-grow:1;"></div>
@@ -33,24 +35,24 @@
   <div style="position:relative; display:flex; align-items:flex-end; gap:48px;">
     <div style="display:flex; flex-direction:column; gap:18px; max-width:720px;">
       <div style="font-family:'Bodoni Moda',Georgia,'Times New Roman',serif; font-size:44px; line-height:1.02; letter-spacing:-.02em;">
-        <div>Sun-hardy golf apparel,</div>
-        <div style="font-style:italic;">built for the long afternoon.</div>
+        <div>Faith isn&#39;t a Sunday thing.</div>
+        <div style="font-style:italic;">Wear it on the first tee.</div>
       </div>
-      <div style="font-size:22px; line-height:1.45; color:rgba(30,58,43,.72); text-wrap:pretty;">UPF 50 polos, layers and headwear. Free shipping over [$XX].</div>
+      <div style="font-size:21px; line-height:1.45; color:rgba(23,57,44,.72); text-wrap:pretty;">Moisture-wicking polos at $64.95, plus hoodies and perforated snapbacks.</div>
     </div>
     <div style="flex-grow:1;"></div>
-    <div style="display:flex; flex-direction:column; align-items:flex-end; gap:16px; flex:0 0 auto;">
-      <div style="background:{{accent}}; color:#F8F3E9; font-size:16px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; padding:18px 30px; border-radius:100px; white-space:nowrap;">Shop the line</div>
-      <div style="font-size:15px; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:rgba(30,58,43,.6); white-space:nowrap;">[YOURSITE.COM]</div>
+    <div style="display:flex; flex-direction:column; align-items:flex-end; gap:14px; flex:0 0 auto;">
+      <div style="background:{{accent}}; color:#F8F3E9; font-size:16px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; padding:18px 30px; border-radius:100px; white-space:nowrap;">Shop the collection</div>
+      <div style="font-size:14px; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:rgba(23,57,44,.6); white-space:nowrap;">figtreegolf.com</div>
     </div>
   </div>
 
 </div>
 </x-dc>
-<script data-dc-script data-props='{"accent":{"editor":"color","default":"#C0603C","options":["#C0603C","#A14B6B","#C9A227","#8E9E7C"],"section":"Look"},"$preview":{"width":1200,"height":628}}'>
+<script data-dc-script data-props='{"accent":{"editor":"color","default":"#1F6B63","options":["#1F6B63","#2F6B45","#1B3A5C","#B0873A"],"section":"Look"},"$preview":{"width":1200,"height":628}}'>
 class Component extends DCLogic {
   renderVals() {
-    return { accent: this.props.accent ?? '#C0603C' };
+    return { accent: this.props.accent ?? '#1F6B63' };
   }
 }
 </script>
