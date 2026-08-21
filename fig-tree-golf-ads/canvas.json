@@ -1,14 +1,15 @@
 {
   "artboards": [
-    { "file": "Main.dc.html", "x": 0, "y": 0, "w": 1080, "h": 1350, "title": "Feed ad 4:5 — brand" },
+    { "file": "Main.dc.html", "x": 0, "y": 0, "w": 1080, "h": 1350, "title": "Feed ad 4:5 — the hook" },
     { "file": "Story.dc.html", "x": 1240, "y": 0, "w": 1080, "h": 1920, "title": "Story 9:16 — Fishers of Men" },
-    { "file": "Square.dc.html", "x": 2480, "y": 0, "w": 1080, "h": 1080, "title": "Square 1:1 — the mission" },
-    { "file": "Banner.dc.html", "x": 2480, "y": 1200, "w": 1200, "h": 628, "title": "Display banner 1200x628" },
-    { "file": "Flyer.dc.html", "x": 3800, "y": 0, "w": 816, "h": 1056, "title": "Flyer — US Letter", "print": "fixed" }
+    { "file": "CodeCard.dc.html", "x": 2480, "y": 0, "w": 1080, "h": 1080, "title": "Square 1:1 — the code" },
+    { "file": "Square.dc.html", "x": 2480, "y": 1200, "w": 1080, "h": 1080, "title": "Square 1:1 — why I rep it" },
+    { "file": "Banner.dc.html", "x": 3720, "y": 0, "w": 1200, "h": 628, "title": "Display banner 1200x628" },
+    { "file": "Flyer.dc.html", "x": 3720, "y": 748, "w": 816, "h": 1056, "title": "Flyer — US Letter", "print": "fixed" }
   ],
   "annotations": [
-    { "id": "note-brand", "x": 0, "y": -250, "w": 460, "text": "Copy pulled from figtreegolf.com: the Christ Driven Golf line, \"Faith isn't a Sunday thing, it's a life thing,\" the Fishers of Men polo (Matthew 4:19), the 10:31 reference, $64.95, the moisture-wicking premium blend, and the Buckner International partnership.\n\nNOT pulled: your real colors, fonts and logo — the site is blocked from this session. The fig leaf here is a stand-in for your embroidered mark, and the green/teal is my guess at your palette. Send the logo file and hex codes and I'll drop the real ones in." },
-    { "id": "note-placeholders", "x": 3800, "y": -250, "w": 400, "text": "Anything in [BRACKETS] is a fact I don't have — event date, venue, discount, social handle, the polo's real colorways. Fill those before this prints or runs.\n\nDouble-check the Buckner wording against however you're allowed to describe the partnership." }
+    { "id": "note-brand", "x": 0, "y": -270, "w": 460, "text": "Brand material is real, pulled from figtreegolf.com: Christ Driven Golf, \"Faith isn't a Sunday thing, it's a life thing,\" the Fishers of Men polo (Matthew 4:19), the 10:31 reference, $64.95, the moisture-wicking premium blend, the Buckner International partnership.\n\nStill stand-ins: the fig leaf mark, the green/teal palette, and the Bodoni + Archivo pairing. The site is blocked from this session, so I never saw the real logo, colors or fonts. Send them and I'll swap them in." },
+    { "id": "note-affiliate", "x": 3720, "y": -270, "w": 440, "text": "Every unit carries a disclosure line — keep it. US FTC rules want your material connection clear and conspicuous, close to the recommendation, not buried in a caption tail.\n\nBefore running any of this, check Fig Tree Golf's affiliate terms: whether you may use the logo and brand name, whether paid search on their brand terms is allowed, and how you're permitted to describe the Buckner partnership.\n\n[BRACKETS] = your code, link, handle, name, discount, QR." }
   ],
   "launch": { "view": "canvas" }
 }
