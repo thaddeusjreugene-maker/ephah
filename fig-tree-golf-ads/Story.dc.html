@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&display=swap">
+  <style>
+    body { margin:0; font-family:'Archivo','Helvetica Neue',Helvetica,Arial,sans-serif; }
+    a { color:#C0603C; text-decoration:none; }
+    a:hover { color:#E08A5E; }
+  </style>
+</helmet>
+
+<div style="position:relative; width:1080px; height:1920px; overflow:hidden; box-sizing:border-box; padding:200px 90px 240px; display:flex; flex-direction:column; background:#1E3A2B; color:#F5EFE3;">
+
+  <svg viewBox="0 0 100 100" aria-hidden="true" style="position:absolute; left:-260px; top:520px; width:900px; height:900px; fill:rgba(245,239,227,.06);">
+    <path d="M50,84 C44,84 38,88 32,86 C26,84 24,76 28,72 C22,74 12,72 10,64 C8,56 16,50 22,50 C16,44 14,32 20,26 C26,20 36,24 40,30 C38,22 42,10 50,8 C58,10 62,22 60,30 C64,24 74,20 80,26 C86,32 84,44 78,50 C84,50 92,56 90,64 C88,72 78,74 72,72 C76,76 74,84 68,86 C62,88 56,84 50,84 Z"></path>
+  </svg>
+
+  <div style="position:relative; display:flex; align-items:center; gap:20px;">
+    <svg viewBox="0 0 100 100" aria-hidden="true" style="width:46px; height:46px; flex:0 0 auto; fill:#F5EFE3;">
+      <path d="M50,84 C44,84 38,88 32,86 C26,84 24,76 28,72 C22,74 12,72 10,64 C8,56 16,50 22,50 C16,44 14,32 20,26 C26,20 36,24 40,30 C38,22 42,10 50,8 C58,10 62,22 60,30 C64,24 74,20 80,26 C86,32 84,44 78,50 C84,50 92,56 90,64 C88,72 78,74 72,72 C76,76 74,84 68,86 C62,88 56,84 50,84 Z"></path>
+    </svg>
+    <div style="font-size:22px; font-weight:600; letter-spacing:.34em; text-transform:uppercase;">Fig Tree Golf</div>
+  </div>
+
+  <div style="position:relative; margin-top:120px; display:flex; flex-direction:column; gap:40px;">
+    <div style="font-size:22px; font-weight:700; letter-spacing:.32em; text-transform:uppercase; color:{{accent}};">New drop</div>
+    <div style="font-family:'Bodoni Moda',Georgia,'Times New Roman',serif; font-size:132px; line-height:.92; letter-spacing:-.02em; font-weight:400;">
+      <div>The Orchard</div>
+      <div style="font-style:italic;">Polo</div>
+    </div>
+  </div>
+
+  <div style="position:relative; margin-top:96px; display:flex; flex-direction:column;">
+    <div style="display:flex; gap:34px; align-items:baseline; padding:32px 0; border-top:1px solid rgba(245,239,227,.24);">
+      <div style="font-family:'Bodoni Moda',Georgia,serif; font-size:34px; color:{{accent}}; flex:0 0 60px;">01</div>
+      <div style="font-size:31px; line-height:1.4; color:rgba(245,239,227,.82); text-wrap:pretty;">A ribbed collar that still stands up after a season of washes.</div>
+    </div>
+    <div style="display:flex; gap:34px; align-items:baseline; padding:32px 0; border-top:1px solid rgba(245,239,227,.24);">
+      <div style="font-family:'Bodoni Moda',Georgia,serif; font-size:34px; color:{{accent}}; flex:0 0 60px;">02</div>
+      <div style="font-size:31px; line-height:1.4; color:rgba(245,239,227,.82); text-wrap:pretty;">Four-way stretch, UPF 50, dry by the turn.</div>
+    </div>
+    <div style="display:flex; gap:34px; align-items:baseline; padding:32px 0; border-top:1px solid rgba(245,239,227,.24); border-bottom:1px solid rgba(245,239,227,.24);">
+      <div style="font-family:'Bodoni Moda',Georgia,serif; font-size:34px; color:{{accent}}; flex:0 0 60px;">03</div>
+      <div style="font-size:31px; line-height:1.4; color:rgba(245,239,227,.82); text-wrap:pretty;">Cut long on purpose — it stays tucked on the back nine.</div>
+    </div>
+  </div>
+
+  <div style="position:relative; margin-top:72px; display:flex; align-items:center; gap:28px;">
+    <div style="font-family:'Bodoni Moda',Georgia,serif; font-size:74px; line-height:1;">[$PRICE]</div>
+    <div style="flex-grow:1;"></div>
+    <div style="display:flex; gap:14px;">
+      <div style="width:52px; height:52px; border-radius:100px; background:#F5EFE3;"></div>
+      <div style="width:52px; height:52px; border-radius:100px; background:#C0603C;"></div>
+      <div style="width:52px; height:52px; border-radius:100px; background:#8E9E7C;"></div>
+      <div style="width:52px; height:52px; border-radius:100px; background:#2B2A26;"></div>
+    </div>
+  </div>
+  <div style="position:relative; margin-top:14px; font-size:20px; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:rgba(245,239,227,.6);">Four colors</div>
+
+  <div style="flex-grow:1;"></div>
+
+  <div style="position:relative; display:flex; flex-direction:column; gap:26px; align-items:flex-start;">
+    <div style="background:{{accent}}; color:#F8F3E9; font-size:24px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; padding:26px 52px; border-radius:100px;">Shop the drop</div>
+    <div style="font-size:22px; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:rgba(245,239,227,.6);">[YOURSITE.COM] · [@HANDLE]</div>
+  </div>
+
+</div>
+</x-dc>
+<script data-dc-script data-props='{"accent":{"editor":"color","default":"#C0603C","options":["#C0603C","#A14B6B","#C9A227","#8E9E7C"],"section":"Look"},"$preview":{"width":1080,"height":1920}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#C0603C' };
+  }
+}
+</script>
+</body>
+</html>

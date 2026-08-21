@@ -1,0 +1,16 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html", "x": 0, "y": 0, "w": 1080, "h": 1350, "title": "Feed ad 4:5" },
+    { "file": "Story.dc.html", "x": 1240, "y": 0, "w": 1080, "h": 1920, "title": "Story 9:16 — product drop" },
+    { "file": "Square.dc.html", "x": 2480, "y": 0, "w": 1080, "h": 1080, "title": "Square 1:1 — positioning" },
+    { "file": "Banner.dc.html", "x": 2480, "y": 1200, "w": 1200, "h": 628, "title": "Display banner 1200x628" },
+    { "file": "Flyer.dc.html", "x": 3800, "y": 0, "w": 816, "h": 1056, "title": "Flyer — US Letter", "print": "fixed" },
+    { "file": "DirectionB.dc.html", "x": 0, "y": 1470, "w": 540, "h": 675 },
+    { "file": "DirectionC.dc.html", "x": 620, "y": 1470, "w": 540, "h": 675 }
+  ],
+  "annotations": [
+    { "id": "note-direction", "x": 0, "y": -210, "w": 420, "text": "Direction A — Sun-drenched Heritage.\nWarm cream, fig-leaf green, clay accent, Bodoni Moda over Archivo. Built out across all five ads.\n\nB and C below are sketches only — say the word and I'll rebuild the set in either." },
+    { "id": "note-placeholders", "x": 3800, "y": -210, "w": 400, "text": "Anything in [BRACKETS] is a real fact I don't have — price, date, club, URL, handle, member discount. Fill those in before anything goes to print or to a media buy." }
+  ],
+  "launch": { "view": "canvas" }
+}
